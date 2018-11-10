@@ -1,0 +1,20 @@
+Welcome to the CUIDADO-DEL-AGUA- wiki!
+<HTML>
+
+<HEAD>
+
+<TITLE>Proyecto del cuidado del agua</TITLE>
+
+</HEAD>
+
+<body bgcolor="greed">
+
+<H1 ALIGN="CENTER"><font size="15">
+
+Cuidado del agua
+
+</H1></font>
+
+
+</BODY>
+</HTML>
